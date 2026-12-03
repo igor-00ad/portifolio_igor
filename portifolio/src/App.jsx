@@ -28,6 +28,7 @@ import Formacao from './components/Formacao/Formacao.jsx'
           resumo={perfil.resumo}
           cidade={perfil.cidade}
         />
+        
 
         <Secao id="sobre">
           <p className="etiqueta-secao">01 / sobre</p>
